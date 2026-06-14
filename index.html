@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>4$0 Supply | Premium Advertising</title>
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <canvas id="starfield"></canvas>
+    <div class="bg-overlay"></div>
+
+    <header>
+        <div class="header-top">
+            <a href="index.html" class="logo-link">
+                <div class="logo-container">
+                    <img src="logo.png" alt="4$0 Supply" class="logo-img">
+                    <div class="brand-text">
+                        <h1 class="hover-text">4$0 Supply</h1>
+                        <span class="slogan">Fast Shipping, Guaranteed.</span>
+                    </div>
+                </div>
+            </a>
+            <nav class="nav-tabs">
+                <a href="#products" class="hover-text">Products</a>
+                <a href="support.html" class="hover-text">Support</a>
+            </nav>
+        </div>
+        <div class="header-intro">
+            <p>We got what you need! Giving you the best smoke and more. • 4$0 Supply est. 2026. • 5 years in the game 😎✌️</p>
+            <p class="shipping-note">Prices do not include shipping. Shipping varies from $5–$20.</p>
+        </div>
+    </header>
+
+    <div class="catalog-toolbar">
+        <div class="search-container">
+            <input type="text" id="product-search" class="search-bar" placeholder="Search products...">
+        </div>
+        <div class="category-container">
+            <div class="category-tabs">
+                <button class="category-tab active" data-category="all">All</button>
+                <button class="category-tab" data-category="flower">Flower</button>
+                <button class="category-tab" data-category="disposable">Disposables</button>
+                <button class="category-tab" data-category="wax">Wax</button>
+                <button class="category-tab" data-category="gummies">Gummies</button>
+                <button class="category-tab" data-category="mushrooms">Mushrooms</button>
+                <button class="category-tab" data-category="prerolls">Prerolls</button>
+            </div>
+        </div>
+        <p id="product-count" class="product-count">52 products</p>
+    </div>
+
+    <main id="products">
+        <div class="container">
+            <div class="section-title">
+                <h2 class="hover-text">Current Selection</h2>
+            </div>
+            <section class="product-grid" id="product-list">
+                <article class="product-card new-arrival" data-category="disposable" data-title="ACE ULTRA [FIFA/World Cup Edition] {LIMITED RELEASE}" data-description="4 new flavors + collectible Ace ball/case that can be displayed. Redesigned hardware. These will sell fast 🔥🔥<br><br>✅AUTHENTIC✅" data-price="1 for $22<br>10+ for $20 each<br>25+ for $18 each<br>50+ for $16 each<br>100+ for $15 each" data-media="videos/IMG_2679.MP4" data-image="frames/IMG_2679.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_2679.jpg" alt="ACE ULTRA [FIFA/World Cup Edition] {LIMITED RELEASE}" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_2679.jpg">
+                            <source src="videos/IMG_2679.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Disposables</span>
+                        <h3 class="product-title hover-text">ACE ULTRA [FIFA/World Cup Edition] {LIMITED RELEASE}</h3>
+                        <p class="product-description">4 new flavors + collectible Ace ball/case that can be displayed. Redesigned hardware. These will sell fast 🔥🔥 ✅AUTHEN...</p>
+                        <p class="price">1 for $22</p>
+                    </div>
+                </article>
+                <article class="product-card new-arrival" data-category="disposable" data-title="HITZ INFINITY ♾️ [Safari Edition]" data-description="New design, new screen. A mix of Hitz new flavors and old flavors! One the heaviest hitters on the menu 💥<br><br>AUTHENTIC ✅" data-price="1 for $20<br>10+ for $18 each<br>25+ for $16 each<br>50+ for $14.5 each<br>100+ for $13.5 each" data-media="videos/IMG_2678.MP4" data-image="frames/IMG_2678.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_2678.jpg" alt="HITZ INFINITY ♾️ [Safari Edition]" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_2678.jpg">
+                            <source src="videos/IMG_2678.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Disposables</span>
+                        <h3 class="product-title hover-text">HITZ INFINITY ♾️ [Safari Edition]</h3>
+                        <p class="product-description">New design, new screen. A mix of Hitz new flavors and old flavors! One the heaviest hitters on the menu 💥 AUTHENTIC ✅</p>
+                        <p class="price">1 for $20</p>
+                    </div>
+                </article>
+                <article class="product-card new-arrival" data-category="disposable" data-title="Crybaby Trios 3G Liquid Diamonds + Live Resin Disposables" data-description="Crazy flavors on these. 3 different combinations on each device. Great flipper brand 🔄😎<br><br>AUTHENTIC ✅" data-price="1 for $20 each<br>10+ for $18 each<br>25+ for $16 each<br>50+ for $14.5 each<br>100+ for $13.5 each" data-media="videos/IMG_2677.MP4" data-image="frames/IMG_2677.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_2677.jpg" alt="Crybaby Trios 3G Liquid Diamonds + Live Resin Disposables" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_2677.jpg">
+                            <source src="videos/IMG_2677.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Disposables</span>
+                        <h3 class="product-title hover-text">Crybaby Trios 3G Liquid Diamonds + Live Resin Disposables</h3>
+                        <p class="product-description">Crazy flavors on these. 3 different combinations on each device. Great flipper brand 🔄😎 AUTHENTIC ✅</p>
+                        <p class="price">1 for $20 each</p>
+                    </div>
+                </article>
+                <article class="product-card new-arrival" data-category="disposable" data-title="Clean Carts [Spring/Cycling Edition] Liquid Diamonds + Live Resin 2G Disposables" data-description="25 new flavors! Reseller recommended 😎<br><br>AUTHENTIC ✅" data-price="1 for $20 each<br>10+ for $18 each<br>25+ for $16 each<br>50+ for $14.5 each<br>100+ for $13.5 each" data-media="videos/IMG_2676.MP4" data-image="frames/IMG_2676.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_2676.jpg" alt="Clean Carts [Spring/Cycling Edition] Liquid Diamonds + Live Resin 2G Disposables" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_2676.jpg">
+                            <source src="videos/IMG_2676.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Disposables</span>
+                        <h3 class="product-title hover-text">Clean Carts [Spring/Cycling Edition] Liquid Diamonds + Live Resin 2G Disposables</h3>
+                        <p class="product-description">25 new flavors! Reseller recommended 😎 AUTHENTIC ✅</p>
+                        <p class="price">1 for $20 each</p>
+                    </div>
+                </article>
+                <article class="product-card new-arrival" data-category="wax" data-title="Riip: Powered by Luminate - Live Resin BADDER" data-description="Authentic ✅<br><br>Really potent smell/nose on these! Popular Cali brand!" data-price="$85 for an Oz<br>$285 for a QP<br>$475 for a HP<br>$850 for a P" data-media="videos/IMG_2646.MP4" data-image="frames/IMG_2646.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_2646.jpg" alt="Riip: Powered by Luminate - Live Resin BADDER" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_2646.jpg">
+                            <source src="videos/IMG_2646.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Wax</span>
+                        <h3 class="product-title hover-text">Riip: Powered by Luminate - Live Resin BADDER</h3>
+                        <p class="product-description">Authentic ✅ Really potent smell/nose on these! Popular Cali brand!</p>
+                        <p class="price">$85 for an Oz</p>
+                    </div>
+                </article>
+                <article class="product-card new-arrival" data-category="wax" data-title="Riip: Powered by Luminate - Live Resin SUGAR WAX" data-description="Authentic ✅<br><br>Really potent smell/nose on these! Popular Cali brand!" data-price="$85 for an Oz<br>$285 for a QP<br>$475 for a HP<br>$850 for a P" data-media="videos/IMG_2647.MP4" data-image="frames/IMG_2647.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_2647.jpg" alt="Riip: Powered by Luminate - Live Resin SUGAR WAX" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_2647.jpg">
+                            <source src="videos/IMG_2647.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Wax</span>
+                        <h3 class="product-title hover-text">Riip: Powered by Luminate - Live Resin SUGAR WAX</h3>
+                        <p class="product-description">Authentic ✅ Really potent smell/nose on these! Popular Cali brand!</p>
+                        <p class="price">$85 for an Oz</p>
+                    </div>
+                </article>
+                <article class="product-card new-arrival" data-category="wax" data-title="Live Resin House Badder 🍯" data-description="New supplier! Freshly made and the nose on these go crazy!<br><br>Strains Available:<br>- Apples N Oranges<br>- Sour Tangie" data-price="$70 for an Oz<br>$225 for a QP<br>$350 for a HP<br>$600 for a P" data-media="videos/IMG_2648.MP4" data-image="frames/IMG_2648.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_2648.jpg" alt="Live Resin House Badder 🍯" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_2648.jpg">
+                            <source src="videos/IMG_2648.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Wax</span>
+                        <h3 class="product-title hover-text">Live Resin House Badder 🍯</h3>
+                        <p class="product-description">New supplier! Freshly made and the nose on these go crazy! Strains Available: - Apples N Oranges - Sour Tangie</p>
+                        <p class="price">$70 for an Oz</p>
+                    </div>
+                </article>
+                <article class="product-card new-arrival" data-category="flower" data-title="Blueberry OG 🫐" data-description="Licensed Deps ✅" data-price="$60 for an Oz<br>$200 for a QP<br>$300 for a HP<br>$500 for a P" data-media="videos/IMG_2627.MP4" data-image="frames/IMG_2627.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_2627.jpg" alt="Blueberry OG 🫐" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_2627.jpg">
+                            <source src="videos/IMG_2627.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Flower</span>
+                        <h3 class="product-title hover-text">Blueberry OG 🫐</h3>
+                        <p class="product-description">Licensed Deps ✅</p>
+                        <p class="price">$60 for an Oz</p>
+                    </div>
+                </article>
+                <article class="product-card new-arrival" data-category="flower" data-title="Ice Cream Cake 🍦 🍰" data-description="Licensed Deps ✅" data-price="$65 for an Oz<br>$225 for a QP<br>$350 for a HP<br>$600 for a P" data-media="videos/IMG_2626.MP4" data-image="frames/IMG_2626.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_2626.jpg" alt="Ice Cream Cake 🍦 🍰" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_2626.jpg">
+                            <source src="videos/IMG_2626.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Flower</span>
+                        <h3 class="product-title hover-text">Ice Cream Cake 🍦 🍰</h3>
+                        <p class="product-description">Licensed Deps ✅</p>
+                        <p class="price">$65 for an Oz</p>
+                    </div>
+                </article>
+                <article class="product-card new-arrival" data-category="flower" data-title="Neon Dream 🌦️" data-description="Licensed Indoor Flower ✅<br><br>Beautiful nug structure and color. Amazing nose. This one will go! 🔥" data-price="$90 for an Oz<br>$295 for a QP<br>$485 for a HP<br>$875 for a P" data-media="videos/IMG_2625.MP4" data-image="frames/IMG_2625.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_2625.jpg" alt="Neon Dream 🌦️" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_2625.jpg">
+                            <source src="videos/IMG_2625.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Flower</span>
+                        <h3 class="product-title hover-text">Neon Dream 🌦️</h3>
+                        <p class="product-description">Licensed Indoor Flower ✅ Beautiful nug structure and color. Amazing nose. This one will go! 🔥</p>
+                        <p class="price">$90 for an Oz</p>
+                    </div>
+                </article>
+                <article class="product-card new-arrival" data-category="flower" data-title="GG4 (Gorilla Glue #4) 🦍" data-description="Licensed Indoor Flower ✅<br><br>Large nugs on this one! Hard to find any GG types right now. Classic strain! 10/10 gas nose ⛽" data-price="$85 for an Oz<br>$285 for a QP<br>$475 for a HP<br>$850 for a P" data-media="videos/IMG_2624.MP4" data-image="frames/IMG_2624.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_2624.jpg" alt="GG4 (Gorilla Glue #4) 🦍" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_2624.jpg">
+                            <source src="videos/IMG_2624.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Flower</span>
+                        <h3 class="product-title hover-text">GG4 (Gorilla Glue #4) 🦍</h3>
+                        <p class="product-description">Licensed Indoor Flower ✅ Large nugs on this one! Hard to find any GG types right now. Classic strain! 10/10 gas nose ⛽</p>
+                        <p class="price">$85 for an Oz</p>
+                    </div>
+                </article>
+                <article class="product-card new-arrival" data-category="flower" data-title="Lemon Tree Kush 🍋 🌳" data-description="Licensed Indoor Flower ✅<br><br>Strong citrus/gassy nose! Fluffy nugs. Honestly this is a steal guaranteed to flip nicely 💸" data-price="$75 for an Oz<br>$265 for a QP<br>$425 for a HP<br>$750 for a P" data-media="videos/IMG_2623.MP4" data-image="frames/IMG_2623.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_2623.jpg" alt="Lemon Tree Kush 🍋 🌳" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_2623.jpg">
+                            <source src="videos/IMG_2623.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Flower</span>
+                        <h3 class="product-title hover-text">Lemon Tree Kush 🍋 🌳</h3>
+                        <p class="product-description">Licensed Indoor Flower ✅ Strong citrus/gassy nose! Fluffy nugs. Honestly this is a steal guaranteed to flip nicely 💸</p>
+                        <p class="price">$75 for an Oz</p>
+                    </div>
+                </article>
+                <article class="product-card" data-category="disposable" data-title="Favorites 3G Liquid Diamond Disposables" data-description="AUTHENTIC ✅<br><br>20 different strains/flavors! Good value brand to flip 💸" data-price="1 for $21<br>10+ for $19 each<br>25+ for $17 each<br>50+ for $15.5 each<br>100+ for $14.5 each" data-media="videos/IMG_2554.MP4" data-image="frames/IMG_2554.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_2554.jpg" alt="Favorites 3G Liquid Diamond Disposables" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_2554.jpg">
+                            <source src="videos/IMG_2554.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Disposables</span>
+                        <h3 class="product-title hover-text">Favorites 3G Liquid Diamond Disposables</h3>
+                        <p class="product-description">AUTHENTIC ✅ 20 different strains/flavors! Good value brand to flip 💸</p>
+                        <p class="price">1 for $21</p>
+                    </div>
+                </article>
+                <article class="product-card" data-category="flower" data-title="Skittlez x Runtz 🍬" data-description="Licensed Indoor Flower ✅<br><br>Super strong candy nose for the candy lovers 🍭, the trichomes making everything look nice, this’ll be a fan favorite 🤩<br><br>RESTOCKED ♻️" data-price="$95 for an Oz<br>$315 for a QP<br>$525 for a HP<br>$950 for a P" data-media="videos/IMG_2552.MP4" data-image="frames/IMG_2552.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_2552.jpg" alt="Skittlez x Runtz 🍬" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_2552.jpg">
+                            <source src="videos/IMG_2552.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Flower</span>
+                        <h3 class="product-title hover-text">Skittlez x Runtz 🍬</h3>
+                        <p class="product-description">Licensed Indoor Flower ✅ Super strong candy nose for the candy lovers 🍭, the trichomes making everything look nice, t...</p>
+                        <p class="price">$95 for an Oz</p>
+                    </div>
+                </article>
+                <article class="product-card" data-category="disposable" data-title="Cakes - She Hits Different (OG EDITION) 2G Disposables" data-description="AUTHENTIC ✅<br><br>Classic Cali brand 💯" data-price="1 for $20<br>10+ for $18 each<br>25+ for $16 each<br>50+ for $14.5 each<br>100+ for $13.5 each" data-media="videos/IMG_2524.MP4" data-image="frames/IMG_2524.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_2524.jpg" alt="Cakes - She Hits Different (OG EDITION) 2G Disposables" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_2524.jpg">
+                            <source src="videos/IMG_2524.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Disposables</span>
+                        <h3 class="product-title hover-text">Cakes - She Hits Different (OG EDITION) 2G Disposables</h3>
+                        <p class="product-description">AUTHENTIC ✅ Classic Cali brand 💯</p>
+                        <p class="price">1 for $20</p>
+                    </div>
+                </article>
+                <article class="product-card" data-category="disposable" data-title="FRYD Presents: DONUTS Liquid Diamond + Live Resin 2G Disposables + Hash Hole Joint" data-description="AUTHENTIC ✅<br><br>Super cool devices. Small/portable size. Each disposable has a Hash Hole joint that's guaranteed to HIT along with the dispo" data-price="1 for $20<br>10+ for $18 each<br>25+ for $16 each<br>50+ for $14.5 each<br>100+ for $13.5 each" data-media="videos/IMG_2522.MP4" data-image="frames/IMG_2522.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_2522.jpg" alt="FRYD Presents: DONUTS Liquid Diamond + Live Resin 2G Disposables + Hash Hole Joint" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_2522.jpg">
+                            <source src="videos/IMG_2522.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Disposables</span>
+                        <h3 class="product-title hover-text">FRYD Presents: DONUTS Liquid Diamond + Live Resin 2G Disposables + Hash Hole Joint</h3>
+                        <p class="product-description">AUTHENTIC ✅ Super cool devices. Small/portable size. Each disposable has a Hash Hole joint that&#x27;s guaranteed to HIT a...</p>
+                        <p class="price">1 for $20</p>
+                    </div>
+                </article>
+                <article class="product-card" data-category="disposable" data-title="BESOS Liquid Diamond 2G Dual Chamber/Dual Strain Disposables" data-description="Popular brand to turn up the trap ✊🏽<br><br>AUTHENTIC ✅" data-price="1 for $20<br>10+ for $18 each<br>25+ for $16.5 each<br>50+ for $15 each<br>100+ for $14 each" data-media="videos/IMG_2521.MP4" data-image="frames/IMG_2521.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_2521.jpg" alt="BESOS Liquid Diamond 2G Dual Chamber/Dual Strain Disposables" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_2521.jpg">
+                            <source src="videos/IMG_2521.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Disposables</span>
+                        <h3 class="product-title hover-text">BESOS Liquid Diamond 2G Dual Chamber/Dual Strain Disposables</h3>
+                        <p class="product-description">Popular brand to turn up the trap ✊🏽 AUTHENTIC ✅</p>
+                        <p class="price">1 for $20</p>
+                    </div>
+                </article>
+                <article class="product-card" data-category="disposable" data-title="HITZ INFINITY ♾️ [Zeus Edition]" data-description="New design, new screen. A mix of Hitz most popular flavors all out into this 1 drop! One the heaviest hitters on the menu 💥<br><br>AUTHENTIC ✅" data-price="1 for $20<br>10+ for $18 each<br>25+ for $16 each<br>50+ for $14.5 each<br>100+ for $13.5 each" data-media="videos/IMG_2520.MP4" data-image="frames/IMG_2520.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_2520.jpg" alt="HITZ INFINITY ♾️ [Zeus Edition]" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_2520.jpg">
+                            <source src="videos/IMG_2520.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Disposables</span>
+                        <h3 class="product-title hover-text">HITZ INFINITY ♾️ [Zeus Edition]</h3>
+                        <p class="product-description">New design, new screen. A mix of Hitz most popular flavors all out into this 1 drop! One the heaviest hitters on the...</p>
+                        <p class="price">1 for $20</p>
+                    </div>
+                </article>
+                <article class="product-card" data-category="disposable" data-title="[SERIES 8] LUIGI Live Resin &amp; Liquid Diamonds 2G Disposable + Infused Premium Preroll" data-description="AUTHENTIC ✅<br><br>All new flavors! Super cool LED screen on the bottom of the device." data-price="1 for $22<br>10+ for $20 each<br>25+ for $18 each<br>50+ for $16.5 each<br>100+ for $15.5 each<br><br>REPLICA<br><br>1 for $15<br>10+ for $13 each<br>25+ for $11.5 each<br>50+ for $10.5 each<br>100+ for $9.5 each" data-media="videos/IMG_2519.MP4" data-image="frames/IMG_2519.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_2519.jpg" alt="[SERIES 8] LUIGI Live Resin &amp; Liquid Diamonds 2G Disposable + Infused Premium Preroll" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_2519.jpg">
+                            <source src="videos/IMG_2519.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Disposables</span>
+                        <h3 class="product-title hover-text">[SERIES 8] LUIGI Live Resin &amp; Liquid Diamonds 2G Disposable + Infused Premium Preroll</h3>
+                        <p class="product-description">AUTHENTIC ✅ All new flavors! Super cool LED screen on the bottom of the device.</p>
+                        <p class="price">1 for $22</p>
+                    </div>
+                </article>
+                <article class="product-card" data-category="flower" data-title="Green Lows 💨" data-description="Yes there's stems and leaves but you can easily double the price on these by cleaning them up. Got lots of these, go crazy yall. Nose is good for the price too 🫱🏼‍🫲🏼" data-price="$45 for an Oz<br>$165 for a QP<br>$225 for a HP<br>$350 for a P" data-media="videos/IMG_2518.MP4" data-image="frames/IMG_2518.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_2518.jpg" alt="Green Lows 💨" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_2518.jpg">
+                            <source src="videos/IMG_2518.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Flower</span>
+                        <h3 class="product-title hover-text">Green Lows 💨</h3>
+                        <p class="product-description">Yes there&#x27;s stems and leaves but you can easily double the price on these by cleaning them up. Got lots of these, go...</p>
+                        <p class="price">$45 for an Oz</p>
+                    </div>
+                </article>
+                <article class="product-card" data-category="flower" data-title="Runtz OG 🩹" data-description="Licensed Light Assist/Indoor Faker ✅<br><br>Runtz can never go wrong 🔥" data-price="$75 for an Oz<br>$260 for a QP<br>$425 for a HP<br>$750 for a P" data-media="videos/IMG_2517.MP4" data-image="frames/IMG_2517.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_2517.jpg" alt="Runtz OG 🩹" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_2517.jpg">
+                            <source src="videos/IMG_2517.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Flower</span>
+                        <h3 class="product-title hover-text">Runtz OG 🩹</h3>
+                        <p class="product-description">Licensed Light Assist/Indoor Faker ✅ Runtz can never go wrong 🔥</p>
+                        <p class="price">$75 for an Oz</p>
+                    </div>
+                </article>
+                <article class="product-card" data-category="flower" data-title="King Cherry Exotics" data-description="Licensed Exotic Flower ✅<br><br>If you've tried the King Cherry before, this batch is even better! Beautiful look and mostly large nugs! 🔥 Higher grade flower for the smoker connoisseurs" data-price="$115 for an Oz<br>$360 for a QP<br>$625 for a HP<br>$1150 for a P" data-media="videos/IMG_2516.MP4" data-image="frames/IMG_2516.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_2516.jpg" alt="King Cherry Exotics" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_2516.jpg">
+                            <source src="videos/IMG_2516.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Flower</span>
+                        <h3 class="product-title hover-text">King Cherry Exotics</h3>
+                        <p class="product-description">Licensed Exotic Flower ✅ If you&#x27;ve tried the King Cherry before, this batch is even better! Beautiful look and mostly...</p>
+                        <p class="price">$115 for an Oz</p>
+                    </div>
+                </article>
+                <article class="product-card" data-category="flower" data-title="Superboof Exotics" data-description="Licensed Exotic Flower ✅<br><br>A fan favorite strain that will knock you out your seat. Superboof is back smokin like some fine wine 🍷😮💨" data-price="$120 for an Oz<br>$375 for a QP<br>$650 for a HP<br>$1200 for a P" data-media="videos/IMG_2515.MP4" data-image="frames/IMG_2515.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_2515.jpg" alt="Superboof Exotics" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_2515.jpg">
+                            <source src="videos/IMG_2515.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Flower</span>
+                        <h3 class="product-title hover-text">Superboof Exotics</h3>
+                        <p class="product-description">Licensed Exotic Flower ✅ A fan favorite strain that will knock you out your seat. Superboof is back smokin like some...</p>
+                        <p class="price">$120 for an Oz</p>
+                    </div>
+                </article>
+                <article class="product-card" data-category="flower" data-title="Purple Z" data-description="Licensed Indoor Flower ✅<br><br>Bringing you better prices every week 😎, budget indoor that'll be worth your time. Go crazy with this one 🔥🔥" data-price="$75 for an Oz<br>$265 for a QP<br>$435 for a HP<br>$775 for a P" data-media="videos/IMG_2448.MP4" data-image="frames/IMG_2448.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_2448.jpg" alt="Purple Z" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_2448.jpg">
+                            <source src="videos/IMG_2448.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Flower</span>
+                        <h3 class="product-title hover-text">Purple Z</h3>
+                        <p class="product-description">Licensed Indoor Flower ✅ Bringing you better prices every week 😎, budget indoor that&#x27;ll be worth your time. Go crazy...</p>
+                        <p class="price">$75 for an Oz</p>
+                    </div>
+                </article>
+                <article class="product-card" data-category="flower" data-title="Caribbean Breeze 🍹" data-description="Licensed Light Assist/Indoor Faker ✅<br><br>A lot of yall been loving the light assist flower. These look so good they could be considered indoor to some! Rich citrus nose mixed with some sweet earthy flavors!" data-price="$70 for an Oz<br>$260 for a QP<br>$415 for a HP<br>$725 for a P" data-media="videos/IMG_2447.MP4" data-image="frames/IMG_2447.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_2447.jpg" alt="Caribbean Breeze 🍹" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_2447.jpg">
+                            <source src="videos/IMG_2447.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Flower</span>
+                        <h3 class="product-title hover-text">Caribbean Breeze 🍹</h3>
+                        <p class="product-description">Licensed Light Assist/Indoor Faker ✅ A lot of yall been loving the light assist flower. These look so good they could...</p>
+                        <p class="price">$70 for an Oz</p>
+                    </div>
+                </article>
+                <article class="product-card" data-category="disposable" data-title="Whole Melts 2G DUAL CHAMBER Live Resin + Live Diamond Disposables [PHASE 5, V1]" data-description="AUTHENTIC ✅<br><br>New phase 5 v1 is out! 20 new limited edition flavors. 2 strains in 1" data-price="1 for $20 each<br>10+ for $18 each<br>25+ for $16 each<br>50+ for $14.5 each<br>100+ for $13.5 each<br><br>Replica<br><br>1 for $15 each<br>10+ for $13 each<br>25+ for $11.5 each<br>50+ for $10.5 each<br>100+ for $9.5 each" data-media="videos/IMG_2444.MP4" data-image="frames/IMG_2444.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_2444.jpg" alt="Whole Melts 2G DUAL CHAMBER Live Resin + Live Diamond Disposables [PHASE 5, V1]" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_2444.jpg">
+                            <source src="videos/IMG_2444.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Disposables</span>
+                        <h3 class="product-title hover-text">Whole Melts 2G DUAL CHAMBER Live Resin + Live Diamond Disposables [PHASE 5, V1]</h3>
+                        <p class="product-description">AUTHENTIC ✅ New phase 5 v1 is out! 20 new limited edition flavors. 2 strains in 1</p>
+                        <p class="price">1 for $20 each</p>
+                    </div>
+                </article>
+                <article class="product-card" data-category="disposable" data-title="ACE ULTRA [GOLD EDITION] V2" data-description="Some new flavors, new box design. Better terps 😎<br><br>✅AUTHENTIC✅" data-price="1 for $20<br>10+ for $18 each<br>25+ for $16 each<br>50+ for $15.5 each<br>100+ for $14.5 each<br><br>Replicas<br><br>1 for $15 each<br>10+ for $13 each<br>25+ for $11.5 each<br>50+ for $10.5 each<br>100+ for $9.5 each" data-media="videos/IMG_2443.MP4" data-image="frames/IMG_2443.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_2443.jpg" alt="ACE ULTRA [GOLD EDITION] V2" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_2443.jpg">
+                            <source src="videos/IMG_2443.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Disposables</span>
+                        <h3 class="product-title hover-text">ACE ULTRA [GOLD EDITION] V2</h3>
+                        <p class="product-description">Some new flavors, new box design. Better terps 😎 ✅AUTHENTIC✅</p>
+                        <p class="price">1 for $20</p>
+                    </div>
+                </article>
+                <article class="product-card" data-category="disposable" data-title="Fade 2G Live Resin + Liquid Diamonds Disposables (3-In-1 Pack)" data-description="AUTHENTIC ✅<br><br>For everyone that's looking for the best BANG for ya buck 💸<br><br>Includes: A 2G Disposable, 100MG gummy edible, and a 1G preroll (liquid diamond infused)" data-price="1 for $21<br>10+ for $19 each<br>25+ for $17 each<br>50+ for $15.5 each<br>100+ for $14.50 each" data-media="videos/IMG_2384.MP4" data-image="frames/IMG_2384.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_2384.jpg" alt="Fade 2G Live Resin + Liquid Diamonds Disposables (3-In-1 Pack)" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_2384.jpg">
+                            <source src="videos/IMG_2384.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Disposables</span>
+                        <h3 class="product-title hover-text">Fade 2G Live Resin + Liquid Diamonds Disposables (3-In-1 Pack)</h3>
+                        <p class="product-description">AUTHENTIC ✅ For everyone that&#x27;s looking for the best BANG for ya buck 💸 Includes: A 2G Disposable, 100MG gummy edible...</p>
+                        <p class="price">1 for $21</p>
+                    </div>
+                </article>
+                <article class="product-card" data-category="mushrooms" data-title="Polaroid x Devour 5G Mushroom Gummies 🍄🍬" data-description="AUTHENTIC ✅. BEST TASTING MUSHROOM EDIBLES! PERIOD. Super strong mushroom blend! Longer storage life and harder to melt compared to the chocolates. Definitely will rock your world. Fan Favorite! 🔥🔥" data-price="1 for $19<br>10+ for $18 each<br>25+ for $16 each<br>50+ for $14.5 each<br>100+ for $13.5 each" data-media="videos/IMG_2354.MP4" data-image="frames/IMG_2354.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_2354.jpg" alt="Polaroid x Devour 5G Mushroom Gummies 🍄🍬" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_2354.jpg">
+                            <source src="videos/IMG_2354.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Mushrooms</span>
+                        <h3 class="product-title hover-text">Polaroid x Devour 5G Mushroom Gummies 🍄🍬</h3>
+                        <p class="product-description">AUTHENTIC ✅. BEST TASTING MUSHROOM EDIBLES! PERIOD. Super strong mushroom blend! Longer storage life and harder to me...</p>
+                        <p class="price">1 for $19</p>
+                    </div>
+                </article>
+                <article class="product-card" data-category="mushrooms" data-title="Fusion 6G Mushroom Chocolate Bars" data-description="AUTHENTIC ✅. Organic, premium mushrooms and milk chocolate, 10 flavors." data-price="1 for $17<br>10+ for $15 each<br>25+ for $13 each<br>50+ for $11.5 each<br>100+ for $10.5 each" data-media="videos/IMG_2309.MP4" data-image="frames/IMG_2309.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_2309.jpg" alt="Fusion 6G Mushroom Chocolate Bars" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_2309.jpg">
+                            <source src="videos/IMG_2309.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Mushrooms</span>
+                        <h3 class="product-title hover-text">Fusion 6G Mushroom Chocolate Bars</h3>
+                        <p class="product-description">AUTHENTIC ✅. Organic, premium mushrooms and milk chocolate, 10 flavors.</p>
+                        <p class="price">1 for $17</p>
+                    </div>
+                </article>
+                <article class="product-card" data-category="disposable" data-title="HITZ INFINITY [Exclusive Edition]" data-description="AUTHENTIC ✅. Very limited drop on these, only 1000 boxes sent out by HITZ. Some new flavors, updated LED screen. Top quality oil." data-price="1 for $20<br>10+ for $18 each<br>25+ for $16 each<br>50+ for $14.5 each<br>100+ for $13.5 each" data-media="videos/IMG_2308.MP4" data-image="frames/IMG_2308.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_2308.jpg" alt="HITZ INFINITY [Exclusive Edition]" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_2308.jpg">
+                            <source src="videos/IMG_2308.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Disposables</span>
+                        <h3 class="product-title hover-text">HITZ INFINITY [Exclusive Edition]</h3>
+                        <p class="product-description">AUTHENTIC ✅. Very limited drop on these, only 1000 boxes sent out by HITZ. Some new flavors, updated LED screen. Top...</p>
+                        <p class="price">1 for $20</p>
+                    </div>
+                </article>
+                <article class="product-card" data-category="disposable" data-title="Stealthy 2G Liquid Diamonds" data-description="AUTHENTIC ✅. The future of vaping cannabis, your all-in-one disposable with a built in smoke filter that gets rid of any exhaled vapor and odor." data-price="1 for $20<br>10+ for $18 each<br>25+ for $16.5 each<br>50+ $15.5 each<br>100+ $14.5 each" data-media="videos/IMG_2292.MP4" data-image="frames/IMG_2292.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_2292.jpg" alt="Stealthy 2G Liquid Diamonds" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_2292.jpg">
+                            <source src="videos/IMG_2292.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Disposables</span>
+                        <h3 class="product-title hover-text">Stealthy 2G Liquid Diamonds</h3>
+                        <p class="product-description">AUTHENTIC ✅. The future of vaping cannabis, your all-in-one disposable with a built in smoke filter that gets rid of...</p>
+                        <p class="price">1 for $20</p>
+                    </div>
+                </article>
+                <article class="product-card" data-category="gummies" data-title="Cereal Bars: Exotics Edition" data-description="AUTHENTIC ✅. 600MG of full spectrum cannabis oil infused in each bar! 6 pieces per bar, 100MG per piece!" data-price="1 for $11<br>10+ for $10 each<br>25+ for $9 each<br>50+ for $7.5 each<br>100+ for $6.5 each" data-media="videos/IMG_2214.MP4" data-image="frames/IMG_2214.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_2214.jpg" alt="Cereal Bars: Exotics Edition" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_2214.jpg">
+                            <source src="videos/IMG_2214.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Gummies</span>
+                        <h3 class="product-title hover-text">Cereal Bars: Exotics Edition</h3>
+                        <p class="product-description">AUTHENTIC ✅. 600MG of full spectrum cannabis oil infused in each bar! 6 pieces per bar, 100MG per piece!</p>
+                        <p class="price">1 for $11</p>
+                    </div>
+                </article>
+                <article class="product-card" data-category="disposable" data-title="Smoothie Bar [Blend 3.0] 2G" data-description="AUTHENTIC ✅. One of the newest brands on the come up. 2 strains in 1." data-price="1 for $20 each<br>10+ for $18 each<br>25+ for $16.5 each<br>50+ $15.5 each<br>100+ $14.5 each" data-media="videos/IMG_2212.MP4" data-image="frames/IMG_2212.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_2212.jpg" alt="Smoothie Bar [Blend 3.0] 2G" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_2212.jpg">
+                            <source src="videos/IMG_2212.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Disposables</span>
+                        <h3 class="product-title hover-text">Smoothie Bar [Blend 3.0] 2G</h3>
+                        <p class="product-description">AUTHENTIC ✅. One of the newest brands on the come up. 2 strains in 1.</p>
+                        <p class="price">1 for $20 each</p>
+                    </div>
+                </article>
+                <article class="product-card" data-category="prerolls" data-title="Hitz Classic - Rosin Dab Tip 2G" data-description="Innovation Meets Elevation. 2G Rosin Dab Tip." data-price="1 for $20 each<br>10+ for $18 each<br>25+ for 16.5 each<br>50+ for $15.5 each<br>100+ for $14.5 each" data-media="videos/IMG_2133.MP4" data-image="frames/IMG_2133.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_2133.jpg" alt="Hitz Classic - Rosin Dab Tip 2G" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_2133.jpg">
+                            <source src="videos/IMG_2133.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Prerolls</span>
+                        <h3 class="product-title hover-text">Hitz Classic - Rosin Dab Tip 2G</h3>
+                        <p class="product-description">Innovation Meets Elevation. 2G Rosin Dab Tip.</p>
+                        <p class="price">1 for $20 each</p>
+                    </div>
+                </article>
+                <article class="product-card" data-category="disposable" data-title="FRYD Liquid Diamonds" data-description="The OG Collection. 2G Liquid Diamonds." data-price="1 for $20<br>10+ for $18 each<br>25+ for $16 each<br>50+ for $14.50 each<br>100+ $13.50 each" data-media="videos/IMG_2132.MP4" data-image="frames/IMG_2132.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_2132.jpg" alt="FRYD Liquid Diamonds" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_2132.jpg">
+                            <source src="videos/IMG_2132.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Disposables</span>
+                        <h3 class="product-title hover-text">FRYD Liquid Diamonds</h3>
+                        <p class="product-description">The OG Collection. 2G Liquid Diamonds.</p>
+                        <p class="price">1 for $20</p>
+                    </div>
+                </article>
+                <article class="product-card" data-category="flower" data-title="KAWS Moonrocks (Exotic Edition)" data-description="Exotic Edition Infused Flower." data-price="$90 for an Oz<br>$260 for a QP<br>$425 for a HP<br>$750 for a P" data-media="videos/IMG_2105.MP4" data-image="frames/IMG_2105.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_2105.jpg" alt="KAWS Moonrocks (Exotic Edition)" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_2105.jpg">
+                            <source src="videos/IMG_2105.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Flower</span>
+                        <h3 class="product-title hover-text">KAWS Moonrocks (Exotic Edition)</h3>
+                        <p class="product-description">Exotic Edition Infused Flower.</p>
+                        <p class="price">$90 for an Oz</p>
+                    </div>
+                </article>
+                <article class="product-card" data-category="disposable" data-title="Pastime 2G Liquid Diamond Disposable" data-description="Liquid Diamond Disposable Vape." data-price="1 for $18<br>10+ for $15 each<br>25+ for $13 each<br>50+ for $11.5 each<br>100+ for $10.5 each" data-media="videos/IMG_2062.MP4" data-image="frames/IMG_2062.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_2062.jpg" alt="Pastime 2G Liquid Diamond Disposable" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_2062.jpg">
+                            <source src="videos/IMG_2062.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Disposables</span>
+                        <h3 class="product-title hover-text">Pastime 2G Liquid Diamond Disposable</h3>
+                        <p class="product-description">Liquid Diamond Disposable Vape.</p>
+                        <p class="price">1 for $18</p>
+                    </div>
+                </article>
+                <article class="product-card" data-category="disposable" data-title="Cali Clear (Party Pack)" data-description="Party Pack Special. High Potency 2G Vape." data-price="1 for $20<br>10+ for $18 each<br>25+ for $16 each<br>50+ for $14.5 each<br>100+ for $13.5 each" data-media="videos/IMG_2060.MP4" data-image="frames/IMG_2060.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_2060.jpg" alt="Cali Clear (Party Pack)" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_2060.jpg">
+                            <source src="videos/IMG_2060.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Disposables</span>
+                        <h3 class="product-title hover-text">Cali Clear (Party Pack)</h3>
+                        <p class="product-description">Party Pack Special. High Potency 2G Vape.</p>
+                        <p class="price">1 for $20</p>
+                    </div>
+                </article>
+                <article class="product-card" data-category="gummies" data-title="Devour Sour Belt Edibles" data-description="3000MG Industrial Strength Sour Belts." data-price="1 for $20<br>10+ for $17.5 each<br>25+ $15 each<br>50+ for $12.5 each<br>100+ for $11 each" data-media="videos/IMG_2015.MP4" data-image="frames/IMG_2015.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_2015.jpg" alt="Devour Sour Belt Edibles" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_2015.jpg">
+                            <source src="videos/IMG_2015.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Gummies</span>
+                        <h3 class="product-title hover-text">Devour Sour Belt Edibles</h3>
+                        <p class="product-description">3000MG Industrial Strength Sour Belts.</p>
+                        <p class="price">1 for $20</p>
+                    </div>
+                </article>
+                <article class="product-card" data-category="wax" data-title="Arcadia Extracts Exotic Candy" data-description="Exotic Candy Series. High Terpene Badder." data-price="$80 for an Oz<br>$285 for a QP<br>$465 for a HP<br>$825 for a P" data-media="videos/IMG_2014.MP4" data-image="frames/IMG_2014.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_2014.jpg" alt="Arcadia Extracts Exotic Candy" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_2014.jpg">
+                            <source src="videos/IMG_2014.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Wax</span>
+                        <h3 class="product-title hover-text">Arcadia Extracts Exotic Candy</h3>
+                        <p class="product-description">Exotic Candy Series. High Terpene Badder.</p>
+                        <p class="price">$80 for an Oz</p>
+                    </div>
+                </article>
+                <article class="product-card" data-category="prerolls" data-title="Sherbinskis x Doja Pak" data-description="Live Rosin Infused Joints." data-price="1 for $28<br>10+ for $26.5<br>25+ for $25<br>50+ for $23.5<br>100+ for $22" data-media="videos/IMG_1992.MP4" data-image="frames/IMG_1992.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_1992.jpg" alt="Sherbinskis x Doja Pak" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_1992.jpg">
+                            <source src="videos/IMG_1992.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Prerolls</span>
+                        <h3 class="product-title hover-text">Sherbinskis x Doja Pak</h3>
+                        <p class="product-description">Live Rosin Infused Joints.</p>
+                        <p class="price">1 for $28</p>
+                    </div>
+                </article>
+                <article class="product-card" data-category="wax" data-title="WHOLE MELT [HAVANA] PREMIUM LIVE RESIN" data-description="Havana Series. Ultra-Premium Live Resin Badder." data-price="$95 for an Oz<br>$320 for a QP<br>$540 for a HP<br>$975 for a P" data-media="videos/IMG_1886.MP4" data-image="frames/IMG_1886.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_1886.jpg" alt="WHOLE MELT [HAVANA] PREMIUM LIVE RESIN" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_1886.jpg">
+                            <source src="videos/IMG_1886.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Wax</span>
+                        <h3 class="product-title hover-text">WHOLE MELT [HAVANA] PREMIUM LIVE RESIN</h3>
+                        <p class="product-description">Havana Series. Ultra-Premium Live Resin Badder.</p>
+                        <p class="price">$95 for an Oz</p>
+                    </div>
+                </article>
+                <article class="product-card" data-category="disposable" data-title="Flavorz DUOZ V2 Dual Chamber" data-description="V2 Dual Chamber Technology. 2G Disposable." data-price="1 for $20<br>10+ for $17 each<br>25+ for $15 each<br>50+ for $13 each<br>100+ for $12 each" data-media="videos/IMG_1855.MP4" data-image="frames/IMG_1855.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_1855.jpg" alt="Flavorz DUOZ V2 Dual Chamber" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_1855.jpg">
+                            <source src="videos/IMG_1855.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Disposables</span>
+                        <h3 class="product-title hover-text">Flavorz DUOZ V2 Dual Chamber</h3>
+                        <p class="product-description">V2 Dual Chamber Technology. 2G Disposable.</p>
+                        <p class="price">1 for $20</p>
+                    </div>
+                </article>
+                <article class="product-card" data-category="disposable" data-title="Crybaby 2G Liquid Diamonds" data-description="Premium Liquid Diamonds + Live Resin Blend." data-price="1 for $20<br>10+ for $17 each<br>25+ for $15 each<br>50+ for $13 each<br>100+ for $12 each" data-media="videos/IMG_1854.MP4" data-image="frames/IMG_1854.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_1854.jpg" alt="Crybaby 2G Liquid Diamonds" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_1854.jpg">
+                            <source src="videos/IMG_1854.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Disposables</span>
+                        <h3 class="product-title hover-text">Crybaby 2G Liquid Diamonds</h3>
+                        <p class="product-description">Premium Liquid Diamonds + Live Resin Blend.</p>
+                        <p class="price">1 for $20</p>
+                    </div>
+                </article>
+                <article class="product-card" data-category="disposable" data-title="BOUTIQ SWITCH V5 (Orb Edition) 2G" data-description="V5 Orb Edition. 2G Dual Chamber Switch." data-price="AUTHENTIC:<br>1 for $21<br>10+ for $19 each<br>25+ for $17 each<br>50+ for $15.5 each<br>100+ for $14.5 each<br><br>REPLICA:<br>1 for $15 each<br>10+ for $13 each<br>25+ for $11 each<br>50+ for $10.5 each<br>100+ for $9.5 each" data-media="videos/IMG_1816.MP4" data-image="frames/IMG_1816.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_1816.jpg" alt="BOUTIQ SWITCH V5 (Orb Edition) 2G" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_1816.jpg">
+                            <source src="videos/IMG_1816.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Disposables</span>
+                        <h3 class="product-title hover-text">BOUTIQ SWITCH V5 (Orb Edition) 2G</h3>
+                        <p class="product-description">V5 Orb Edition. 2G Dual Chamber Switch.</p>
+                        <p class="price">AUTHENTIC:</p>
+                    </div>
+                </article>
+                <article class="product-card" data-category="disposable" data-title="PLUME Liquid Live Diamond" data-description="Liquid Live Diamond 2G Disposable." data-price="1 for $20<br>10+ for $18 each<br>25+ for $16 each<br>50+ for $14.5 each<br>100+ for $13.5 each" data-media="videos/IMG_1731.MP4" data-image="frames/IMG_1731.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_1731.jpg" alt="PLUME Liquid Live Diamond" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_1731.jpg">
+                            <source src="videos/IMG_1731.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Disposables</span>
+                        <h3 class="product-title hover-text">PLUME Liquid Live Diamond</h3>
+                        <p class="product-description">Liquid Live Diamond 2G Disposable.</p>
+                        <p class="price">1 for $20</p>
+                    </div>
+                </article>
+                <article class="product-card" data-category="gummies" data-title="Terp Burst" data-description="Premium Cannabis Infused Gummies." data-price="1 for $12<br>10+ for $11 each<br>25+ for $10 each<br>50+ for $8.5 each<br>100+ for $7.5 each" data-media="videos/IMG_1613.MP4" data-image="frames/IMG_1613.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_1613.jpg" alt="Terp Burst" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_1613.jpg">
+                            <source src="videos/IMG_1613.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Gummies</span>
+                        <h3 class="product-title hover-text">Terp Burst</h3>
+                        <p class="product-description">Premium Cannabis Infused Gummies.</p>
+                        <p class="price">1 for $12</p>
+                    </div>
+                </article>
+                <article class="product-card" data-category="disposable" data-title="MUHA MEDS (3RD GEN) 2G" data-description="3rd Gen Authentic 2G Disposables." data-price="AUTHENTIC:<br>1 for $24 each<br>10+ for $22 each<br>25+ for $20 each<br>50+ for $18 each<br>100+ for $17 each<br><br>REPLICA:<br>1 for $15<br>10+ for $13 each<br>25+ for $11.5 each<br>50+ for $10.5 each<br>100+ for $9.5 each" data-media="videos/IMG_1298.MP4" data-image="frames/IMG_1298.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_1298.jpg" alt="MUHA MEDS (3RD GEN) 2G" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_1298.jpg">
+                            <source src="videos/IMG_1298.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Disposables</span>
+                        <h3 class="product-title hover-text">MUHA MEDS (3RD GEN) 2G</h3>
+                        <p class="product-description">3rd Gen Authentic 2G Disposables.</p>
+                        <p class="price">AUTHENTIC:</p>
+                    </div>
+                </article>
+                <article class="product-card" data-category="mushrooms" data-title="Penis Envy Mushrooms" data-description="High Potency Magic Mushrooms." data-price="$65 for an Oz<br>$175 for a QP<br>$250 for a HP<br>$400 for a P" data-media="videos/IMG_0314.MOV" data-image="frames/IMG_0314.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_0314.jpg" alt="Penis Envy Mushrooms" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_0314.jpg">
+                            <source src="videos/IMG_0314.MOV" type="video/quicktime">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Mushrooms</span>
+                        <h3 class="product-title hover-text">Penis Envy Mushrooms</h3>
+                        <p class="product-description">High Potency Magic Mushrooms.</p>
+                        <p class="price">$65 for an Oz</p>
+                    </div>
+                </article>
+                <article class="product-card" data-category="other" data-title="Exotic Snow Caps" data-description="THC Isolate Infused Flower." data-price="$95 for an Oz<br>$170 for 2 Oz<br>$325 for a QP<br>$550 for a HP<br>$950 for a P" data-media="videos/IMG_0241.MP4" data-image="frames/IMG_0241.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_0241.jpg" alt="Exotic Snow Caps" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_0241.jpg">
+                            <source src="videos/IMG_0241.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Other</span>
+                        <h3 class="product-title hover-text">Exotic Snow Caps</h3>
+                        <p class="product-description">THC Isolate Infused Flower.</p>
+                        <p class="price">$95 for an Oz</p>
+                    </div>
+                </article>
+                <article class="product-card" data-category="wax" data-title="PREMIUM HOUSE BADDER" data-description="High Potency Live Resin Badder." data-price="$80 for an Oz<br>$265 for a QP<br>$425 for a HP<br>$750 for a P" data-media="videos/IMG_0061.MP4" data-image="frames/IMG_0061.jpg">
+                    <div class="media-container">
+                        <img src="frames/IMG_0061.jpg" alt="PREMIUM HOUSE BADDER" class="product-image" loading="lazy">
+                        <video class="product-video" loop muted playsinline preload="metadata" poster="frames/IMG_0061.jpg">
+                            <source src="videos/IMG_0061.MP4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="product-info">
+                        <span class="category-badge">Wax</span>
+                        <h3 class="product-title hover-text">PREMIUM HOUSE BADDER</h3>
+                        <p class="product-description">High Potency Live Resin Badder.</p>
+                        <p class="price">$80 for an Oz</p>
+                    </div>
+                </article>
+            </section>
+            <p id="empty-state" class="empty-state" hidden>No products match your search.</p>
+        </div>
+    </main>
+
+    <div id="product-modal" class="modal-overlay">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Close">&times;</button>
+            <div class="modal-body">
+                <div class="modal-media">
+                    <img id="modal-image" alt="">
+                    <video id="modal-video" loop muted playsinline controls preload="metadata"></video>
+                </div>
+                <div class="modal-details">
+                    <span id="modal-category" class="category-badge"></span>
+                    <h2 id="modal-title"></h2>
+                    <p id="modal-description"></p>
+                    <div id="modal-price" class="modal-price-list"></div>
+                    <a href="support.html" class="buy-button">Order Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-socials">
+            <a href="https://t.me/kqvzr" class="hover-text" target="_blank" rel="noopener">Telegram @kqvzr</a>
+            <a href="https://instagram.com/impulsemodzz" class="hover-text" target="_blank" rel="noopener">Instagram @impulsemodzz</a>
+        </div>
+        <p class="shipping-note">Prices do not include shipping. Shipping varies from $5–$20.</p>
+        <p class="copyright">&copy; 2026 4$0 SUPPLY. ALL RIGHTS RESERVED.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
