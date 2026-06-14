@@ -171,13 +171,25 @@ const CATEGORY_LABELS = {
       modalPrice.innerHTML = card.dataset.price || "";
 
       if (modalImage) {
-        modalImage.hidden = true;
+        modalImage.src = card.dataset.image || "";
+        modalImage.alt = card.dataset.title || "Product";
+        modalImage.hidden = !!media;
       }
 
-      setModalVideo(media);
-      modal.classList.add("active");
-      document.body.style.overflow = "hidden";
-      modalVideo?.play().catch(() => {});
+      if (media) {
+        setModalVideo(media);
+        modal.classList.add("active");
+        document.body.style.overflow = "hidden";
+        modalVideo?.play().catch(() => {});
+      } else {
+        if (modalVideo) {
+          modalVideo.hidden = true;
+          modalVideo.pause();
+          modalVideo.innerHTML = "";
+        }
+        modal.classList.add("active");
+        document.body.style.overflow = "hidden";
+      }
     });
   });
 

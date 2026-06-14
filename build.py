@@ -12,6 +12,67 @@ INSTAGRAM_URL = "https://instagram.com/impulsemodzz"
 HEADER_INTRO = "We got what you need! Giving you the best smoke and more. • 4$0 Supply est. 2026. • 5 years in the game 😎✌️"
 SHIPPING_NOTE = "Prices do not include shipping. Shipping varies from $5–$20."
 
+PULSE_X_FLAVORS = (
+    "Banana Taffy Freeze, Blue Rancher, Blue Razz Ice, Grapefruit Refresher, Miami Mint, "
+    "Orange Fcuking Fab, Raspberry Peach Lime, Sour Apple Ice, Sour Fcuking Fab, Sour Mango Pineapple, "
+    "Strawberry B-Pop (Strawberry B Burst), Watermelon Ice, Blackberry B Burst, Lemon Heads, "
+    "Lime Berry Orange, Cool Mint, White Peach Raspberry, Blackberry Blueberry, Strawberry Colada, "
+    "Sour Straws, Strawberry Watermelon, ATL Mint (Meteor Edition), Orange Dragon (Meteor Edition), "
+    "Pink &amp; Blue (Meteor Edition), Strawberry Kiwi Ice (Meteor Edition), CreamyMintz (Christmas Edition), "
+    "PepperMintz (Christmas Edition), Cola Slush, Grape Slush, Orange Slush, Peach Perfect Slush, "
+    "Wild Cherry Slush (Slush Edition), Blueberry Jam, Orange Jam, Peach Jam, Raspberry Jam, Strawberry Jam (Jam Edition), "
+    "Dualicious, Pear Of Thieves, Orange Mint, Pink Berry Lemonade, Strawberry Dragon, "
+    "Strawberry B Burst 0% NIC, Sour Fcuking Fab 0% NIC, Miami Mint 0% NIC, Blue Rancher 0% NIC, Sour Apple Ice 0% NIC"
+)
+
+PULSE_15K_FLAVORS = (
+    "B Burst (Blow Pop), California Cherry, Fcuking Fab, Juicy Peach Ice, Meta Moon, Miami Mint, "
+    "Pink Lemonade, Sour Apple Ice, Strawberry Banana, Strawberry Mango, Tropical Rainbow Blast, "
+    "White Gummy Ice, Black Cherry, Blue Mint, Cherry Bomb, Dragon Melon, Grape Blow Pop, Mexico Mango, "
+    "Crazy Melon, Berry Bliss, Watermelon Ice, Omg B-Burst, Grape Lemon, Blueberry Watermelon, "
+    "Orange Creamsicle, Sour Apple Blow Pop, Blue Razz Ice, Frozen Watermelon, Frozen Blackberry Fab, "
+    "Frozen Pina Colada, Frozen Strawberry, Frozen Cherry Apple, Frozen White Grape (Frozen Edition), "
+    "Sour Blue Dust, Sour Cranapple, Sour Gush, Sour Strawberry, Sour Watermelon Drop (Sour Edition), "
+    "Spooky Vanilla, Haunted Blueberry (Halloween Edition), Cool Mint (Planet Edition), IceyMintz, "
+    "CreamyMintz, StoneMintz, Peppermintz, Black Mintz (Mintz Edition), Drop Sour Savers, Orange Mint Savers, "
+    "Pineapple Savers, Wild Berry Savers, Strawberry Savers (Savers Edition), Strawberry Kiwi, "
+    "Raspberry Watermelon, Peach Lemonade, Punch, Banana Ice (Thermal Edition), Tobacco, "
+    "Fcuking Fab 0% NIC, Miami Mint 0% NIC, Strawberry B Burst 0% NIC, Watermelon Ice 0% NIC, Blue Razz Ice 0% NIC"
+)
+
+EXTRA_PRODUCTS = [
+    {
+        "is_new": True,
+        "category": "disposable",
+        "title": "Geek Bar Pulse X 25K",
+        "description": (
+            "GEEK BAR PULSE X DISPOSABLE — ~25,000 puffs (Regular Mode) / ~15,000 puffs (Pulse Mode). "
+            "18ml e-liquid | 5% nicotine (50mg) | 820mAh USB-C rechargeable | Dual Mesh Coil | 3D curved screen.<br><br>"
+            f"<strong>Available flavors:</strong><br>{PULSE_X_FLAVORS}<br><br>✅ AUTHENTIC ✅"
+        ),
+        "price": "1 for $20<br>10+ for $18 each<br>25+ for $16 each<br>50+ for $14.5 each<br>100+ for $13.5 each",
+        "media": "",
+        "remote_media": "",
+        "remote_image": "",
+        "image": "frames/geek-pulse-x.png",
+    },
+    {
+        "is_new": True,
+        "category": "disposable",
+        "title": "Geek Bar Pulse 15K",
+        "description": (
+            "GEEK BAR PULSE DISPOSABLE — ~15,000 puffs (Regular Mode) / ~7,500 puffs (Pulse Mode). "
+            "16ml e-liquid | 5% nicotine (50mg) | 650mAh USB-C rechargeable | Dual Mesh Coil | Large display screen.<br><br>"
+            f"<strong>Available flavors:</strong><br>{PULSE_15K_FLAVORS}<br><br>✅ AUTHENTIC ✅"
+        ),
+        "price": "1 for $18<br>10+ for $16 each<br>25+ for $14.5 each<br>50+ for $13 each<br>100+ for $12 each",
+        "media": "",
+        "remote_media": "",
+        "remote_image": "",
+        "image": "frames/geek-pulse-15k.webp",
+    },
+]
+
 CATEGORY_LABELS = {
     "flower": "Flower",
     "disposable": "Disposables",
@@ -38,7 +99,9 @@ PRODUCT_PATTERN = re.compile(
 def download_file(url: str, dest: str, timeout: int = 120) -> bool:
     if os.path.exists(dest) and os.path.getsize(dest) > 0:
         return True
-    os.makedirs(os.path.dirname(dest), exist_ok=True)
+    dest_dir = os.path.dirname(dest)
+    if dest_dir:
+        os.makedirs(dest_dir, exist_ok=True)
     result = subprocess.run(
         ["curl.exe", "-sL", url, "-o", dest],
         capture_output=True,
@@ -53,20 +116,24 @@ def download_assets(products: list[dict], with_videos: bool = True) -> None:
 
     seen = set()
     for product in products:
-        paths = [product["image"]]
-        if with_videos and product["media"]:
-            paths.append(product["media"])
-        for rel_path in paths:
-            if not rel_path or rel_path in seen:
+        remote_paths = [
+            ("image", product["remote_image"]),
+            ("media", product["remote_media"]),
+        ]
+        for kind, remote_path in remote_paths:
+            if not remote_path or remote_path in seen:
                 continue
-            seen.add(rel_path)
-            url = SITE_URL + rel_path.replace("\\", "/")
-            dest = os.path.join(BASE, rel_path.replace("/", os.sep))
-            is_video = rel_path.lower().startswith("videos/")
+            if kind == "media" and not with_videos:
+                continue
+            seen.add(remote_path)
+            local_path = product["image"] if kind == "image" else product["media"]
+            url = SITE_URL + remote_path.replace("\\", "/")
+            dest = os.path.join(BASE, local_path.replace("/", os.sep))
+            is_video = local_path.lower().endswith((".mp4", ".mov"))
             timeout = 600 if is_video else 120
-            print(f"Downloading {rel_path}...", flush=True)
+            print(f"Downloading {local_path}...", flush=True)
             if not download_file(url, dest, timeout=timeout):
-                print(f"  failed: {rel_path}", flush=True)
+                print(f"  failed: {local_path}", flush=True)
 
 
 def first_price_line(price_html: str) -> str:
@@ -89,7 +156,9 @@ def parse_products(content: str) -> list[dict]:
                 "title": title,
                 "description": description,
                 "price": price,
-                "media": media,
+                "remote_media": media,
+                "remote_image": image,
+                "media": media if media else "",
                 "image": image,
             }
         )
@@ -161,6 +230,7 @@ def build_html(products: list[dict]) -> str:
             </a>
             <nav class="nav-tabs">
                 <a href="#products" class="hover-text">Products</a>
+                <a href="faq.html" class="hover-text">FAQ</a>
                 <a href="support.html" class="hover-text">Support</a>
             </nav>
         </div>
@@ -232,14 +302,39 @@ def build_html(products: list[dict]) -> str:
 </html>"""
 
 
+def migrate_root_to_folders() -> None:
+    """Move loose media files from project root into frames/ and videos/."""
+    frames_dir = os.path.join(BASE, "frames")
+    videos_dir = os.path.join(BASE, "videos")
+    os.makedirs(frames_dir, exist_ok=True)
+    os.makedirs(videos_dir, exist_ok=True)
+
+    for name in os.listdir(BASE):
+        src = os.path.join(BASE, name)
+        if not os.path.isfile(src):
+            continue
+        lower = name.lower()
+        if lower.endswith((".jpg", ".jpeg", ".png", ".webp", ".svg")) and name != "logo.png":
+            dest = os.path.join(frames_dir, name)
+            if not os.path.exists(dest):
+                os.replace(src, dest)
+                print(f"Moved {name} -> frames/{name}", flush=True)
+        elif lower.endswith((".mp4", ".mov")):
+            dest = os.path.join(videos_dir, name)
+            if not os.path.exists(dest):
+                os.replace(src, dest)
+                print(f"Moved {name} -> videos/{name}", flush=True)
+
+
 def main() -> None:
     with open(SOURCE, encoding="utf-8") as f:
         content = f.read()
 
-    products = parse_products(content)
+    products = EXTRA_PRODUCTS + parse_products(content)
     if not products:
         raise SystemExit("No products found in site.html")
 
+    migrate_root_to_folders()
     print(f"Found {len(products)} products. Downloading assets...", flush=True)
     download_assets(products)
 

@@ -510,7 +510,26 @@ footer {
     border-radius: 16px;
 }
 
-.support-page h1 {
+.faq-page .faq-item {
+    margin-bottom: 24px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--glass-border);
+}
+
+.faq-page .faq-item h2 {
+    font-size: 0.95rem;
+    color: var(--primary-green);
+    margin-bottom: 8px;
+}
+
+.faq-page .faq-item p {
+    font-size: 0.88rem;
+    line-height: 1.6;
+}
+
+.faq-page a {
+    color: var(--primary-green);
+}
     color: var(--primary-green);
     margin-bottom: 12px;
 }
